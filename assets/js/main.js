@@ -192,14 +192,14 @@
 
 //Switch Names when hovering on name
 
-document.querySelector('#myName').addEventListener('mousemove',swtichNames)
+// document.querySelector('#myName').addEventListener('mousemove',swtichNames)
 
-function swtichNames(){
-	document.querySelector('#myName').innerText = 'Arvin'	
-}
+// function swtichNames(){
+// 	document.querySelector('#myName').innerText = 'Arvin'	
+// }
 
-document.querySelector('#myName').addEventListener('mouseleave',changeBackName)
+// document.querySelector('#myName').addEventListener('mouseleave',changeBackName)
 
-function changeBackName(){
-	document.querySelector('#myName').innerText = 'Tousdan'
-}
+// function changeBackName(){
+// 	document.querySelector('#myName').innerText = 'Tousdan'
+// }
